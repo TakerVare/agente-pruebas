@@ -1,6 +1,6 @@
-import test from 'node:test';
-import assert from 'node:assert/strict';
-import { slugify } from '../src/slug.js';
+const test = require("node:test");
+const assert = require("node:assert/strict");
+const { slugify } = require("../src/slug");
 
 test('slugify - casos básicos', () => {
   // Caso básico
